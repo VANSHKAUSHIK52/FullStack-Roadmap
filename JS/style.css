@@ -1,0 +1,25 @@
+* { 
+    box-sizing: border-box; }
+
+body { 
+    margin: 0; padding: 24px; font-family: Arial, sans-serif; background: #f3f5f8; }
+
+.container { 
+    max-width: 600px; margin: 30px auto; padding: 24px; background: white; border-radius: 12px; }
+
+form { 
+    display: grid; gap: 10px; }
+
+input, button { 
+    padding: 12px; font-size: 16px; }
+
+button { 
+    cursor: pointer; background: #2563eb; color: white; border: none; border-radius: 5px; }
+
+li { 
+    display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #ddd; }
+
+li button { 
+    background: red; padding: 5px 10px; }
+
+    

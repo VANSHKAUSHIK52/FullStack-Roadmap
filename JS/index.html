@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Expense Tracker</h1>
+        <form id="expenseForm">
+            <input id="description" type="text" placeholder="Expense name" required>
+            <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount" required>
+            <button type="submit">Add Expense</button>
+        </form>
+        <h2>Expenses</h2>
+        <ul id="expenseList"></ul>
+        <h2>Total: ₹<span id="total">0.00</span></h2>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
